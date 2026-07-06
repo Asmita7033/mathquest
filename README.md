@@ -1,0 +1,107 @@
+﻿# Gamification Learning System
+
+A gamified mathematics learning platform designed for students in grades 5-10. The project combines interactive lessons, quiz-style activities, mini-games, rewards, and progress tracking in a bright, student-friendly experience.
+
+## Overview
+
+This repository contains:
+- A React + Vite frontend for the learning experience
+- A Django REST backend for API support and future user progress storage
+
+## Features
+
+- Student-friendly authentication UI
+- Dashboard with XP, lessons, streaks, and badges
+- Trigonometry learning module with explanations and practice
+- Mini-games for reinforcement and engagement
+- Results and rewards screen
+- Clean, responsive UI designed for classroom-style use
+
+## Tech Stack
+
+### Frontend
+- React
+- Vite
+- Tailwind CSS
+
+### Backend
+- Django
+- Django REST Framework
+- SQLite
+
+## Project Structure
+
+```text
+package.json     # Root dev launcher
+backend/         # Django backend project
+frontend/        # React frontend app
+```
+
+## Getting Started
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/Asmita7033/Gamification-learning-system.git
+cd Gamification-learning-system
+```
+
+### 2. Install frontend dependencies
+
+```bash
+cd frontend
+npm install
+```
+
+### 3. Install backend dependencies
+
+```bash
+cd ../backend
+python -m venv .venv
+source .venv/bin/activate   # On Windows use .venv\Scripts\activate
+pip install -r requirements.txt
+```
+
+### 4. Run both apps together
+
+From the repository root:
+
+```bash
+npm run dev
+```
+
+This starts:
+- Frontend on `http://localhost:5173`
+- Backend on `http://127.0.0.1:8000`
+
+### 5. Run the frontend only
+
+```bash
+cd ../frontend
+npm run dev
+```
+
+### 6. Run the backend only
+
+```bash
+cd ../backend
+python manage.py runserver
+```
+
+## API Health Check
+
+The backend includes a basic health endpoint:
+
+```text
+http://127.0.0.1:8000/health/
+```
+
+## Development Notes
+
+- The current build focuses on the interactive UI experience and learning flow.
+- Authentication and real student progress persistence can be added in future iterations.
+- The frontend currently renders the main experience through the app component and can be expanded into a full routed experience.
+
+## License
+
+This project is intended for educational and demonstration purposes.
